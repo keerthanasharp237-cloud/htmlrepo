@@ -1,0 +1,30 @@
+body{
+    background-color:while;
+}
+button{
+    background-color: rgb(233, 36, 36);
+    border-radius: 20px;
+}
+table,td,th{
+    border: 2px solid rgb(6, 5, 5);
+    border-collapse: collapse;
+
+}
+button{
+    button-radius: 20px;
+    border-color:crimson;
+    background-color: crimson;
+    color: white;
+    font-weight: bolder;
+}
+h1{
+    text-align: center;
+    color:black;
+}
+tr{
+    height: 20px;
+    text-align: center;
+}
+th{
+    column-width: 200px;
+}
